@@ -1,0 +1,6 @@
+"unlitgeneric"
+{
+	$basetexture	vgui/replay/thumbnails/icons/icon_mic_off
+	$vertexalpha	1
+	$vertexcolor	1
+}

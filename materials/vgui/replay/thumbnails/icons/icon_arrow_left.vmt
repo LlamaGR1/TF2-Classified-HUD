@@ -1,0 +1,6 @@
+"unlitgeneric"
+{
+	$basetexture	vgui/replay/thumbnails/icons/icon_arrow_left
+	$vertexalpha	1
+	$vertexcolor	1
+}
